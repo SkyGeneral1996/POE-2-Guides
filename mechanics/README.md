@@ -9,8 +9,8 @@
 
 ## Делириум
 
-[Полное пособие](delirium/README.md) · [Шпаргалка](delirium/quick.md) · [Первые пять очков](delirium/README.md#tree) · [Симулякр и Ворон](delirium/README.md#trial)
+[Полное пособие](delirium/README.md) · [Шпаргалка](delirium/quick.md) · [Все 31 очко](delirium/README.md#tree) · [Симулякр и Ворон](delirium/README.md#trial)
 
-[![Дерево Делириума с пятью выбранными узлами](delirium/route.png)](delirium/README.md#tree)
+[Интерактивное дерево Делириума](https://skygeneral1996.github.io/POE-2-Guides/tree.html)
 
 В планах — Разлом, Ритуал и Экспедиция. Для каждой механики будем отдельно разбирать вход, условия провала, дерево, награды и расходы.

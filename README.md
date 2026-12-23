@@ -4,7 +4,7 @@
 
 # С чего начнём?
 
-Уже стоите у зеркала? Откройте **[шпаргалку на одну карту](mechanics/delirium/quick.md)**. Если выпали первые очки Делириума, посмотрите **[дерево с нумерацией](mechanics/delirium/README.md#tree)**.
+Уже стоите у зеркала? Откройте **[шпаргалку на одну карту](mechanics/delirium/quick.md)**. Если выпали первые очки Делириума, посмотрите **[дерево на 31 очко](mechanics/delirium/README.md#tree)**.
 
 ## Выберите задачу
 
@@ -23,7 +23,7 @@
 
 | Первый вечер | Развитие Атласа | После первой победы |
 |---|---|---|
-| [Первая карта и задание](mechanics/delirium/README.md#start) | [Первые пять очков](mechanics/delirium/README.md#tree) | [Варианты фарма](mechanics/delirium/README.md#farm) |
+| [Первая карта и задание](mechanics/delirium/README.md#start) | [Все 31 очко](mechanics/delirium/README.md#tree) | [Варианты фарма](mechanics/delirium/README.md#farm) |
 | [Туман и цветные осколки](mechanics/delirium/README.md#fog) | [Какие пассивки брать](mechanics/delirium/README.md#atlas) | [Сколько заработали](mechanics/delirium/README.md#money) |
 | [Зачарование амулета](mechanics/delirium/README.md#craft) | [Симулякр и Ворон](mechanics/delirium/README.md#trial) | [Разбор ошибок](mechanics/delirium/README.md#faq) |
 

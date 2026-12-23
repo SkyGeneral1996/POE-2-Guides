@@ -1,0 +1,33 @@
+.planner{padding-top:22px}.planner h1{margin:12px 0 20px;font-size:clamp(34px,4vw,48px)}
+#modes,.controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#modes button{flex:auto;font-size:16px}
+#why,.planner p{color:#c6c3bb;font-size:16px}
+.board{display:grid;grid-template-columns:2.2fr 1fr;gap:14px}
+.panel{min-width:0;background:#131618;border:1px solid var(--edge);padding:16px}
+.controls{flex-wrap:nowrap}.controls input{margin:0;flex:1;min-width:60px;accent-color:#e5bc7b}
+.controls strong{min-width:64px;text-align:right}
+.space{background:radial-gradient(ellipse,#30383b55,#131618 70%)}
+#tree{width:100%;display:block}
+#tree line{stroke:#696253;stroke-width:4}
+#tree .lit{stroke:#ecca87;stroke-width:5}
+#tree .soon{stroke:#7ce6da;stroke-dasharray:8 4}
+#tree g{cursor:pointer;outline:none}
+#tree .orb{fill:#15191d;stroke:#958973;stroke-width:2}
+#tree .halo{fill:none;stroke:#977443;stroke-width:2}
+#tree text{text-anchor:middle;dominant-baseline:central;font:bold 24px Georgia;fill:#d7cdbb;pointer-events:none}
+#tree .used .orb{fill:#e2bb79;stroke:#ffe8b7}
+#tree .used text,#tree .up text{fill:#101416}
+#tree .up .orb{stroke:#d9fffa;fill:#73dbcf;filter:drop-shadow(0 0 8px #56d7ca)}
+#tree g:is(.pinned,:hover,:focus-visible) .orb{stroke:white;stroke-width:5}
+.legend{text-align:center;color:#e5bc7b;font-size:14px}em{color:#7ce6da;font-style:normal}
+.desc{padding:24px}.desc h2{margin-top:16px;font-size:27px}.desc strong{display:block;color:#ffcc91;margin:10px 0}
+#bonus{border-top:1px solid var(--edge);padding-top:14px}
+#order{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#order button{display:flex;text-align:left;gap:14px;align-items:center;font-size:15px}
+#order b{min-width:30px;text-align:center}#order span{display:block;font-size:13px}
+#order .done{border-left:4px solid var(--gold)}#order .current{border:2px solid #73dbcf}
+#order button:hover *{color:#15110c}
+#choice{width:100%;padding:8px;margin-bottom:12px}
+@media(max-width:850px){.board,#order{grid-template-columns:1fr}.panel{padding:10px}.desc{padding:18px}#modes button{width:45%;font-size:14px;padding:8px 2px}.legend{font-size:12px}#tree text{font-size:31px}.space{overflow:auto}#tree{width:100%}.panel:first-child{padding:5px}.desc{min-height:290px}.legend{font-size:11px}.controls{padding:6px}}
+
+#tree g{touch-action:manipulation}.controls button:disabled{opacity:.4;cursor:default}

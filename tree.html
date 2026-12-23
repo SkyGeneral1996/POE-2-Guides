@@ -1,0 +1,36 @@
+---
+layout: default
+title: Дерево Делириума
+home: true
+---
+<link rel="stylesheet" href="assets/tree.css">
+<main class="wrap planner">
+<small><a href="mechanics/delirium/#atlas">← ПОСОБИЕ ПО ДЕЛИРИУМУ</a></small>
+<h1>Дерево Делириума</h1>
+<div id="modes"></div>
+<p id="why"></p>
+<div class="board">
+<section class="panel">
+<div class="controls"><button id="prev" aria-label="На шаг назад">−</button><input id="budget" aria-label="Потрачено очков" type="range" min="0" max="31" value="6"><button id="next" aria-label="На шаг вперёд">+</button><strong id="total"></strong></div>
+<div class="space"><svg id="tree" viewBox="0 0 960 710" aria-label="Интерактивная схема связей пассивных умений"></svg></div>
+<div class="legend">● Взято　 <em>◉ Следующее</em>　 ○ В плане　 ◆ Старт</div>
+</section>
+<section class="panel desc">
+<small id="step"></small><h2 id="passive"></h2>
+<p id="effect"></p><strong id="require"></strong>
+<label id="keystone">Эффект ключевого умения<select id="choice"><option>+30% бредовости на картах</option><option>+4 карты в облаке</option></select></label>
+<button id="go">Перейти к шагу</button>
+<p id="bonus"></p>
+<a href="#sequence">Весь порядок прокачки ↓</a>
+</section>
+</div>
+<p>Наведите на узел или коснитесь его, чтобы прочитать описание. Нажмите на узел, чтобы закрепить карточку. Цифры показывают порядок прокачки. При смене стратегии сохраняется бюджет, а маршрут пересчитывается с начала.</p>
+<h2 id="sequence">Порядок прокачки</h2>
+<p>Это рекомендации для планирования. Если на очередном шаге есть условие, сначала выполните его в игре. Ползунок показывает план и позволяет просмотреть ещё закрытые умения.</p>
+<div id="order"></div>
+<p>К концу пути все стратегии охватывают одинаковый набор узлов. Порядок и выбор эффекта в центре могут отличаться. Ссылку из адресной строки можно отправить друзьям.</p>
+<small>ДАННЫЕ ДЕРЕВА · <a href="https://lockit.gg/poe2/maps/atlas-tree/">Lockit</a> · <a href="https://poe2db.tw/ru/Delirium">PoE2DB</a></small>
+</main>
+<script defer src="assets/graph.js"></script>
+<script defer src="assets/plans.js"></script>
+<script defer src="assets/tree.js"></script>
