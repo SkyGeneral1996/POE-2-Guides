@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% unless page.home %}{{ page.title | escape }} · {% endunless %}Атлас изгнанника | Path of Exile 2</title>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<script defer src="{{ '/assets/site.js' | relative_url }}"></script></head>
+<body data-base="{{ site.baseurl }}/"><header><nav class="wrap">
+<a class="brand" href="{{ site.baseurl }}/">✥　Атлас изгнанника</a>
+<a href="{{ site.baseurl }}/#library">Гайды</a>
+<a href="{{ site.baseurl }}/#tools">Инструменты</a>
+<a href="{{ site.baseurl }}/resources/">Ресурсы</a>
+<button id="search">⌕　Поиск　 /</button></nav></header>
+<dialog><button id="close" aria-label="Закрыть">×</button><input id="query" placeholder="Найти в гайдах…" aria-label="Поиск"><div id="results"></div></dialog>
+{% if page.home %}{{ content }}{% else %}
+<main class="wrap reading"><aside><a href="{{ site.baseurl }}/">← На главную</a><div id="toc"></div></aside><article>{{ content }}</article></main>
+{% endif %}
+<footer class="wrap">Неофициальный путеводитель по Path of Exile 2　·　<a href="https://github.com/SkyGeneral1996/POE-2-Guides">GitHub ↗</a></footer>
+</body></html>
